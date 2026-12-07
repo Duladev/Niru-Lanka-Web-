@@ -1,0 +1,1 @@
+function t(){const e=document.querySelector(".se-block");if(!e)return;if(!("IntersectionObserver"in window)){e.classList.add("is-in");return}const n=new IntersectionObserver(i=>{i.some(s=>s.isIntersecting)&&(e.classList.add("is-in"),n.disconnect())},{threshold:.2,rootMargin:"0px 0px -8% 0px"});n.observe(e)}export{t as i};

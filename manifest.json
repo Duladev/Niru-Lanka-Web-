@@ -1,0 +1,1406 @@
+{
+  "createdAt": "2026-12-03T16:21:49.265Z",
+  "quality": {
+    "requestedPageSaved": true,
+    "missingAssets": 0,
+    "brokenLocalRefs": 0,
+    "offlineTest": "not_performed",
+    "structuralStatus": "complete",
+    "evaluationStage": "before_zip_close",
+    "zipClosed": false,
+    "finalization": "pending"
+  },
+  "automaticContentCheck": "Limited to known site responses; other blocked or incomplete content may not be detected",
+  "requestedUrl": "https://www.nirugroup.com/",
+  "finalUrl": "https://www.nirugroup.com/",
+  "pageOutcomes": [],
+  "omittedPageOutcomes": 0,
+  "scope": "Homepage and entered address, then same-host links and sitemaps",
+  "zipasiteBanner": true,
+  "queryStrings": "Omitted from this report; saved page content may still contain original addresses",
+  "offlineTest": "Not performed automatically",
+  "scriptMode": "Original scripts where supported; homepage GTM retained",
+  "cookieNoticeCapture": "Original HTML only; JavaScript-created notices may stay on the live site",
+  "pages": [
+    {
+      "url": "https://www.nirugroup.com/",
+      "file": "index.html",
+      "title": "Swiss Vertically Integrated Manufacture | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/",
+      "file": "savoir-faire-f77cf45b.html",
+      "title": "Savoir-Faire: From Rough Stone to Finished Piece | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/stones/diamonds/",
+      "file": "savoir-faire--stones--diamonds-75d220bc.html",
+      "title": "Diamond Polishing and Precision Cuts | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/stones/colored-stones/",
+      "file": "savoir-faire--stones--colored-stones-7382fa5a.html",
+      "title": "Colored Stone Cutting and Polishing | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/stones/naturality/",
+      "file": "savoir-faire--stones--naturality-1900db6a.html",
+      "title": "Naturality Verification in Our Gemmology Labs | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/sustainability/elevating-people/",
+      "file": "sustainability--elevating-people-d1d0e770.html",
+      "title": "Elevating People | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/sustainability/caring-for-nature/",
+      "file": "sustainability--caring-for-nature-31986a45.html",
+      "title": "Caring for Nature | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/our-world/",
+      "file": "our-world-d4eec04e.html",
+      "title": "Our World: Spreading Happiness | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/contact/",
+      "file": "contact-53e54553.html",
+      "title": "Contact NIRU | Panadura, Sri Lanka"
+    },
+    {
+      "url": "https://www.nirugroup.com/sustainability/product-ethics/",
+      "file": "sustainability--product-ethics-371d124b.html",
+      "title": "Product Ethics and Traceability | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/stones/",
+      "file": "savoir-faire--stones-f9e60aba.html",
+      "title": "Stones: Responsibly Sourced, Polished In House | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/watchmaking/",
+      "file": "savoir-faire--watchmaking-6ee32f2c.html",
+      "title": "Watch Component Manufacturing in Switzerland | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/savoir-faire/jewellery/",
+      "file": "savoir-faire--jewellery-16e2878d.html",
+      "title": "Fine Jewellery Manufacturing in Geneva | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/sustainability/",
+      "file": "sustainability-b1c8af84.html",
+      "title": "Sustainability and ESG | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/our-world/journey/",
+      "file": "our-world--journey-edd03423.html",
+      "title": "Our History: Manufacture since 1979 | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/our-world/people/",
+      "file": "our-world--people-3e55a1d6.html",
+      "title": "Our People and Leadership | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/our-world/presence/",
+      "file": "our-world--presence-5bf27874.html",
+      "title": "Our Locations Worldwide | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/disclaimer/",
+      "file": "disclaimer-b9d224c2.html",
+      "title": "Disclaimer | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/faq/",
+      "file": "faq-49a0ed53.html",
+      "title": "FAQ: Working with NIRU on Watches and Jewellery"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/design/",
+      "file": "competences--design-a5398660.html",
+      "title": "Jewellery and Watch Design Studio | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/cad/",
+      "file": "competences--cad-efa50828.html",
+      "title": "Jewellery CAD Design and Engineering | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/cnc/",
+      "file": "competences--cnc-431fe2ae.html",
+      "title": "CNC Machining for Watches and Jewellery | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/setting/",
+      "file": "competences--setting-94b11b8c.html",
+      "title": "Stone Setting for Watches and Jewellery | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/engraving/",
+      "file": "competences--engraving-d4bc7d41.html",
+      "title": "Laser Engraving and Hallmarking | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/finishing/",
+      "file": "competences--finishing-0f829873.html",
+      "title": "Polishing and Finishing | NIRU"
+    },
+    {
+      "url": "https://www.nirugroup.com/competences/restoration/",
+      "file": "competences--restoration-8d060e70.html",
+      "title": "Watch and Jewellery Restoration | NIRU"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://embeds.iubenda.com/widgets/f384d609-737a-467a-b5ba-1596d3518103.js",
+      "file": "assets/1556d8c719500dd7-f384d609-737a-467a-b5ba-1596d3518103.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/niru-logo.png",
+      "file": "assets/f72e098b33866e9f-niru-logo.png",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/favicon.svg",
+      "file": "assets/6b746fe35b3ac723-favicon.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/main-Dvr2M2Bi.css",
+      "file": "assets/7ceacffe384e8a78-main-Dvr2M2Bi.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/home-ifM2_wnS.css",
+      "file": "assets/d3b00b9dd5fd029f-home-ifM2_wnS.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-niru.mp4",
+      "file": "assets/ccb61dabb83da575-hero-niru.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/hero-niru-mobile.mp4",
+      "file": "assets/749b989f7cc5a559-hero-niru-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/watches-jewellery-mobile-2.webp",
+      "file": "assets/ec21fa8df921d29d-watches-jewellery-mobile-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/watches-jewellery-2.webp",
+      "file": "assets/ac483a94eb7eac10-watches-jewellery-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/hero-jewellery-mobile.webp",
+      "file": "assets/af7f749bb6269f8d-hero-jewellery-mobile.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/hero-jewellery.webp",
+      "file": "assets/d25b55dc5470c4e0-hero-jewellery.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/e2e-stones-mobile.webp",
+      "file": "assets/ff6f3ac8c6adeb8c-e2e-stones-mobile.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/e2e-stones.webp",
+      "file": "assets/94e02c6db7a030c1-e2e-stones.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/10/resp-forest-green.webp",
+      "file": "assets/3afefd36e9c2865e-resp-forest-green.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/resp-forest.mp4",
+      "file": "assets/529d08bc1e454de8-resp-forest.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/ow-presence.webp",
+      "file": "assets/8915e33867a5dda2-ow-presence.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/ow-journey-2048x1365.webp",
+      "file": "assets/9c473eb3d60c98f1-ow-journey-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/ow-people-2048x1365.webp",
+      "file": "assets/43e402a88e0a7262-ow-people-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/world-diamond-council.webp",
+      "file": "assets/3da0ca05b132fbb9-world-diamond-council.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/rjc.webp",
+      "file": "assets/05cca853ca287155-rjc.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/wji-2030.webp",
+      "file": "assets/796c4fba96fccd76-wji-2030.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/ocean-cleanup.webp",
+      "file": "assets/ddebe995897f3fe5-ocean-cleanup.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/gptw-lk.webp",
+      "file": "assets/b5f097a86b2c0f50-gptw-lk.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/NIRU-Responsible-Sourcing-and-Supplier-Management.pdf",
+      "file": "assets/1c5d14950327806f-NIRU-Responsible-Sourcing-and-Supplier-Management.pdf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/NIRU-Ethical-Charter.pdf",
+      "file": "assets/11fd41bff7191eb7-NIRU-Ethical-Charter.pdf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/NIRU-Human-Rights-Ethical-Labour-and-DEI-Policy.pdf",
+      "file": "assets/9d4ddbe9dbb5e6c9-NIRU-Human-Rights-Ethical-Labour-and-DEI-Policy.pdf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/main-CSZelJ76.js",
+      "file": "assets/20ca89dc6da25f4c-main-CSZelJ76.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/home-CkUZnr-7.js",
+      "file": "assets/cac3774dd50c2841-home-CkUZnr-7.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/savoir-faire-BiyU4Nnm.css",
+      "file": "assets/e621417db661c8cf-savoir-faire-BiyU4Nnm.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-savoir-faire.mp4",
+      "file": "assets/f61a461722750571-hero-savoir-faire.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-savoir-faire-mobile.mp4",
+      "file": "assets/02f53906e898cc7c-hero-savoir-faire-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/design.svg",
+      "file": "assets/e693ee98026e27c6-design.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/3dcad.svg",
+      "file": "assets/abd57ee33df34c45-3dcad.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/cnc.svg",
+      "file": "assets/c1fe206084e58f3a-cnc.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/diamonds.svg",
+      "file": "assets/05cdcf37cbc73dc3-diamonds.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/setting.svg",
+      "file": "assets/ff8d7faeb5297a42-setting.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/jewellery.svg",
+      "file": "assets/3a7b13c35edc4927-jewellery.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/engraving.svg",
+      "file": "assets/e16101a11a3941bd-engraving.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/polishing.svg",
+      "file": "assets/1aa8a759ae93f735-polishing.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/watchmaking.svg",
+      "file": "assets/5296fbe8a73790fa-watchmaking.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/restoration.svg",
+      "file": "assets/e520cabee5c969e4-restoration.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/craft/niru-mark.svg",
+      "file": "assets/b8c292280fd8de0c-niru-mark.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/01-design-2048x1365.webp",
+      "file": "assets/d2b2816d2e3981a5-01-design-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/02-source-2048x1365.webp",
+      "file": "assets/8d9eb7293377a369-02-source-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/03-partner-2048x1365.webp",
+      "file": "assets/b98b0a4d51586b3b-03-partner-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/07/hero-watchmaker-2048x1365.webp",
+      "file": "assets/0132563813a05950-hero-watchmaker-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/stones.webp",
+      "file": "assets/66a3e347370ca071-stones.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/savoir-faire-D7d43XLP.js",
+      "file": "assets/30d95b7bb7889d7f-savoir-faire-D7d43XLP.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/stone-C45S2uTQ.css",
+      "file": "assets/190c0c59646799e5-stone-C45S2uTQ.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/diamonds-banner.mp4",
+      "file": "assets/240213d68797fc66-diamonds-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/diamonds-banner-mobile.mp4",
+      "file": "assets/f37079d11d67c14b-diamonds-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/technology.webp",
+      "file": "assets/2dbd36bf1b8bdd07-technology.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/people.webp",
+      "file": "assets/7decfd107387d402-people.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/journey.webp",
+      "file": "assets/0aaac92b6d2bfc91-journey.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/traceability.webp",
+      "file": "assets/cd763196646be722-traceability.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/colored.webp",
+      "file": "assets/051175092953ebfd-colored.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/naturality-river-2048x1158.webp",
+      "file": "assets/8b153f81ea7914d5-naturality-river-2048x1158.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/stone-lis7yFyk.js",
+      "file": "assets/49a487ec20c83040-stone-lis7yFyk.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/colored-banner.mp4",
+      "file": "assets/bc826405e0c49e2d-colored-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/sourcing.webp",
+      "file": "assets/b47a04ef72d7b0b9-sourcing.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/process.webp",
+      "file": "assets/070cd7a8f2168a6a-process.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/tracking.webp",
+      "file": "assets/07f1c31e19a28e6e-tracking.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/cutting-team.webp",
+      "file": "assets/9f4dd78323516047-cutting-team.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/color-matching.webp",
+      "file": "assets/fbffb4ca817755e2-color-matching.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gem-assure.webp",
+      "file": "assets/35d2eb588c3a5160-gem-assure.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/diamonds.webp",
+      "file": "assets/6e2cb2c6084c48b6-diamonds.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/naturality-banner.mp4",
+      "file": "assets/6c05a084d3213b24-naturality-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/diamonds-selection.webp",
+      "file": "assets/2ad184570ad20a9b-diamonds-selection.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/intro-diamonds.webp",
+      "file": "assets/31194c2d79d0a715-intro-diamonds.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/labs-microscope.webp",
+      "file": "assets/1dd0190a8fde64e0-labs-microscope.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/instruments.webp",
+      "file": "assets/8c57eded7325ce87-instruments.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/sustainability-CeJuB7w3.css",
+      "file": "assets/c2fcdf66605bf5f8-sustainability-CeJuB7w3.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/people-meditation.webp",
+      "file": "assets/a4f1f8c90e3f2643-people-meditation.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/learning-continuous.webp",
+      "file": "assets/2b53c5a0671b8554-learning-continuous.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/wellbeing-songkran.webp",
+      "file": "assets/e07c33d12ec9dcfb-wellbeing-songkran.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/women-empowerment.webp",
+      "file": "assets/d97268caef6caa16-women-empowerment.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/community-blood.webp",
+      "file": "assets/ce19366e7700cef4-community-blood.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/community-playground.webp",
+      "file": "assets/1db680a23ecac27e-community-playground.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/care-srilanka.webp",
+      "file": "assets/84ad1d2b79d2fdd9-care-srilanka.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pe-thumb-gems.webp",
+      "file": "assets/43cecd70dd59c1ee-pe-thumb-gems.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/sustainability-BMw8R7tl.js",
+      "file": "assets/f995e373da4d1497-sustainability-BMw8R7tl.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/emissions-flow-base.webp",
+      "file": "assets/4eadd0a2563d7e3c-emissions-flow-base.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/ocean-cleanup-2025.webp",
+      "file": "assets/d968ada9d419be23-ocean-cleanup-2025.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/ocean-cleanup-2026.webp",
+      "file": "assets/6ee9c4eedaaca540-ocean-cleanup-2026.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/nature-recycle-2048x1365.webp",
+      "file": "assets/0ca0c0a255652188-nature-recycle-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/nature-mangrove.webp",
+      "file": "assets/698d3dbcad3a7c3e-nature-mangrove.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/our-world-C__j372p.css",
+      "file": "assets/6a3aa141abe9139d-our-world-C__j372p.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-our-world-2048x1365.webp",
+      "file": "assets/388be87daf17a481-hero-our-world-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/community-srilanka.webp",
+      "file": "assets/47672d17455e05df-community-srilanka.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/workshop-geneva.webp",
+      "file": "assets/3a6a473e6dbb16d6-workshop-geneva.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/tile-1.webp",
+      "file": "assets/0d8b54c093e82528-tile-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/tile-2.webp",
+      "file": "assets/ff18bbdf965d1c8b-tile-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/tile-3.webp",
+      "file": "assets/8e56f8168f81e4ea-tile-3.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/tile-4.webp",
+      "file": "assets/933414c591f6fd4d-tile-4.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/tile-5.webp",
+      "file": "assets/9c3c94b48b2005ac-tile-5.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/tile-6.webp",
+      "file": "assets/083aebe38d94fd0f-tile-6.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/mission-krayon-scaled.webp",
+      "file": "assets/d4ad5547e63b1d51-mission-krayon-scaled.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/e2e-craft.webp",
+      "file": "assets/c310588060920e5c-e2e-craft.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hands-stones-2048x1158.webp",
+      "file": "assets/4002735ca1d5625a-hands-stones-2048x1158.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/duo-savoir-etre.webp",
+      "file": "assets/2b091769e97d9f29-duo-savoir-etre.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/duo-savoir-faire.webp",
+      "file": "assets/df6629181d7bedd6-duo-savoir-faire.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/ow-people.webp",
+      "file": "assets/26bdd8e5bb1a66d7-ow-people.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/ow-journey.webp",
+      "file": "assets/6c1f720040f87be4-ow-journey.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/our-world-CTLoK0Ym.js",
+      "file": "assets/3e91627dff6b4413-our-world-CTLoK0Ym.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/contact-B_gD9YcI.css",
+      "file": "assets/d7a8b79de1ebb281-contact-B_gD9YcI.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/contact-lobby-2048x1010.webp",
+      "file": "assets/02b1e621101b15ad-contact-lobby-2048x1010.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/join-culture.webp",
+      "file": "assets/2ce6bbd8c307dc42-join-culture.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/contact-jEE1bMBf.js",
+      "file": "assets/212d7841aa879bbf-contact-jEE1bMBf.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/pe-hero-gems-mobile-tall.webp",
+      "file": "assets/e8d4e49ccde9da2c-pe-hero-gems-mobile-tall.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pe-hero-gems-2048x1152.webp",
+      "file": "assets/149beee0b2ee2d64-pe-hero-gems-2048x1152.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/valuechain-journey-mobile.webp",
+      "file": "assets/689bbb174072d877-valuechain-journey-mobile.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/valuechain-journey-2048x869.webp",
+      "file": "assets/b7b6b83c67333976-valuechain-journey-2048x869.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pe-activity-traceability.webp",
+      "file": "assets/b94246ec2f23dc1a-pe-activity-traceability.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/identification-tweezers.webp",
+      "file": "assets/3d618157695b253b-identification-tweezers.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/stones-ZCLbxp0l.css",
+      "file": "assets/c19fd2c2b1bc6486-stones-ZCLbxp0l.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-stones-mobile.webp",
+      "file": "assets/f744d64fe7e385a1-hero-stones-mobile.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-stones.webp",
+      "file": "assets/aa149470345f83cc-hero-stones (2).webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hands-stones.webp",
+      "file": "assets/a21ea7c41ee44a6c-hands-stones.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/naturality.mp4",
+      "file": "assets/3a4340d9855dbabd-naturality.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/stones-CtYvjG_F.js",
+      "file": "assets/71378f9d32988673-stones-CtYvjG_F.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/sector-DJYWMjgy.css",
+      "file": "assets/59b5317a49a20330-sector-DJYWMjgy.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-watch.mp4",
+      "file": "assets/490a691c9d2ca19c-hero-watch.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-watch-mobile.mp4",
+      "file": "assets/3c50d693fe531d71-hero-watch-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/watchmaking-index-3.webp",
+      "file": "assets/e646ae737ec13ae3-watchmaking-index-3.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/watchmaking-index-1.webp",
+      "file": "assets/0ab6ec5583277b21-watchmaking-index-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/watchmaking-index-2.webp",
+      "file": "assets/d58155fa80f242c2-watchmaking-index-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/design.svg",
+      "file": "assets/5c13570b71fc6f89-design.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/cad.svg",
+      "file": "assets/e57c32036fb8473d-cad.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/cnc.svg",
+      "file": "assets/c2f9e33510407795-cnc.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/setting.svg",
+      "file": "assets/f6ea32df4f7140ed-setting.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/engraving.svg",
+      "file": "assets/1ee14888c37a9a92-engraving.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/finishing.svg",
+      "file": "assets/59764feef6c5df48-finishing.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/assets/icons/competence/restoration.svg",
+      "file": "assets/6c27d6b300c2c7cb-restoration.svg",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/sector-DwJfoQAp.js",
+      "file": "assets/82c0f72b7b5599e3-sector-DwJfoQAp.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-jewellery.mp4",
+      "file": "assets/8d030b7e2ae9b746-hero-jewellery.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-jewellery-mobile.mp4",
+      "file": "assets/08737fd90218da6b-hero-jewellery-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/jewellery-index-1.webp",
+      "file": "assets/7749015481645fdc-jewellery-index-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/jewellery-index-2.webp",
+      "file": "assets/7ef169037ad178bf-jewellery-index-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/jewellery-index-3.webp",
+      "file": "assets/f173f7ca7d025f9e-jewellery-index-3.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/wdc.webp",
+      "file": "assets/69ddbb27497f85d1-wdc.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/sbti.webp",
+      "file": "assets/d234234317a39ead-sbti.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/ica-2026.webp",
+      "file": "assets/a796c761464ffd81-ica-2026.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/wep.png",
+      "file": "assets/04e8e868a93a8a5a-wep.png",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/ungc-supporter.webp",
+      "file": "assets/dd73e2820a74c42a-ungc-supporter.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/wji-2030.webp",
+      "file": "assets/8373426431efe678-wji-2030.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gptw-slk-scaled.webp",
+      "file": "assets/b88b0423621eeedd-gptw-slk-scaled.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gptw-asia-2025.webp",
+      "file": "assets/80a0c2424689382a-gptw-asia-2025.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gptw-th-scaled.webp",
+      "file": "assets/1ff356ebdc411635-gptw-th-scaled.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/cover-a.webp",
+      "file": "assets/b0a4555cd9313140-cover-a.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/NIRU-ESG-Progress-Report-2024.pdf",
+      "file": "assets/ce3a43f964a609b5-NIRU-ESG-Progress-Report-2024.pdf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/NIRU-ESG-Report-2023.pdf",
+      "file": "assets/2f3870fee4ad37c2-NIRU-ESG-Report-2023.pdf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/corporate-si-H33XZ.css",
+      "file": "assets/2bc422b3f87327cb-corporate-si-H33XZ.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-our-journey.webp",
+      "file": "assets/600037d7c0626569-hero-our-journey.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-1979-2048x1374.webp",
+      "file": "assets/a30f584d3b361275-oj-1979-2048x1374.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-1982.webp",
+      "file": "assets/1451cd6bb587226b-oj-1982.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-1991-2048x1365.webp",
+      "file": "assets/970cee1174157653-oj-1991-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-1996-2048x1374.webp",
+      "file": "assets/e5f91b78e10a7cd4-oj-1996-2048x1374.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2002-2048x1761.webp",
+      "file": "assets/d5ea938d83c8ed53-oj-2002-2048x1761.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2003.webp",
+      "file": "assets/a790ab4a45b81568-oj-2003.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2006.webp",
+      "file": "assets/bc827fff43cb4e8d-oj-2006.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2009-2048x1365.webp",
+      "file": "assets/4bad68e6ab107e78-oj-2009-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2011-2048x1365.webp",
+      "file": "assets/74c49f591d1af971-oj-2011-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2012-2048x1365.webp",
+      "file": "assets/7d7147b2cbbaec12-oj-2012-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2019-2048x1536.webp",
+      "file": "assets/4eb0594b71976a99-oj-2019-2048x1536.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/oj-2020-scaled.webp",
+      "file": "assets/80251d0987a94c99-oj-2020-scaled.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2021-scaled.webp",
+      "file": "assets/bb96fb9d92691cd9-oj-2021-scaled.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2023-scaled.webp",
+      "file": "assets/dc96550b08727cdb-oj-2023-scaled.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/oj-2025.webp",
+      "file": "assets/9b95479ed1f61e2c-oj-2025.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-our-people-2048x1365.webp",
+      "file": "assets/29b44a4e909180e0-hero-our-people-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/corporate-BGYuVIAQ.js",
+      "file": "assets/048abbe62b73658a-corporate-BGYuVIAQ.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/ranjeet-barmecha.webp",
+      "file": "assets/dbc982e424cf1f3c-ranjeet-barmecha.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/rakesh-barmecha.webp",
+      "file": "assets/f114aa2d180e1ef9-rakesh-barmecha.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/keren-benjo.webp",
+      "file": "assets/e12c10992ce1e597-keren-benjo.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/stefano-rettore.webp",
+      "file": "assets/cea6d429bc756707-stefano-rettore.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/sanjay-baid.webp",
+      "file": "assets/4e7eb82491e9de8c-sanjay-baid.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/orit-samet.webp",
+      "file": "assets/79435d84fc671442-orit-samet.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/itay-benjo.webp",
+      "file": "assets/c2f0714d6523a885-itay-benjo.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/micha-aharon.webp",
+      "file": "assets/03553c817f0ccad9-micha-aharon.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/amir-amiel.webp",
+      "file": "assets/1b682f098e99f237-amir-amiel.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/yannick-girardin.webp",
+      "file": "assets/84a406bb0d71e7b9-yannick-girardin.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/sambhav-baid.webp",
+      "file": "assets/138e4da29b15a400-sambhav-baid.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/shai-gohar.webp",
+      "file": "assets/d54464d20f2b654c-shai-gohar.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/alexia-monvoisin.webp",
+      "file": "assets/be75fff2de3c7f9c-alexia-monvoisin.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/kalpesh-shah.webp",
+      "file": "assets/4656224ab6f6a7b6-kalpesh-shah.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/shirley-smuel.webp",
+      "file": "assets/660b399c109365fe-shirley-smuel.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/pv-hq-geneva-2048x1365.webp",
+      "file": "assets/699a36afe948a71b-pv-hq-geneva-2048x1365.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/legal-RG69wwP9.css",
+      "file": "assets/d620cae71600dfa5-legal-RG69wwP9.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/legal-DaaZsOi9.js",
+      "file": "assets/2f6b3e1a38bf14de-legal-DaaZsOi9.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/faq-CPDU2ays.css",
+      "file": "assets/3b18224a45468e38-faq-CPDU2ays.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/faq-Bq7j2VSA.js",
+      "file": "assets/cd6cd6076838fb61-faq-Bq7j2VSA.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/competence-CWvoq_7u.css",
+      "file": "assets/33288ee3673775d9-competence-CWvoq_7u.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/design-banner.mp4",
+      "file": "assets/27de90fb40526c43-design-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/design-banner-mobile.mp4",
+      "file": "assets/6bdde62ab573574e-design-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pl-003.webp",
+      "file": "assets/463a1985ad51e9a3-pl-003.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pl-002.webp",
+      "file": "assets/09b6d374af82d082-pl-002.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pl-004.webp",
+      "file": "assets/fe4b9fd6ab1cb144-pl-004.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/pl-007.webp",
+      "file": "assets/47d2e191a489ca27-pl-007.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/hero-savoir-faire.webp",
+      "file": "assets/d4e03a0e7114b6b8-hero-savoir-faire.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/competence-BsTyxSWe.js",
+      "file": "assets/f8e842f36b3e8127-competence-BsTyxSWe.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/cad-banner.mp4",
+      "file": "assets/b2dddd56743f68d6-cad-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/cad-banner-mobile.mp4",
+      "file": "assets/e8d90a514a58a9fb-cad-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/g1.webp",
+      "file": "assets/f5c42f6298ff1576-g1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/g2.webp",
+      "file": "assets/05b6e9bda43c4d55-g2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/g3.webp",
+      "file": "assets/084b52ec9d6555b4-g3.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/g4.webp",
+      "file": "assets/0a5d8f97a8a26c93-g4.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/g5.webp",
+      "file": "assets/02c091cea1c734f2-g5.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/g6.webp",
+      "file": "assets/199b9909ad046cd1-g6.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/banner-desktop-1-2048x1024.webp",
+      "file": "assets/5c8c2931d234f36b-banner-desktop-1-2048x1024.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/banner-mobile-1.webp",
+      "file": "assets/3f6274ed804dcbe5-banner-mobile-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-01.webp",
+      "file": "assets/2570e905607938a7-gal-01.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-02.webp",
+      "file": "assets/3e2e31ea670c1fc4-gal-02.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-03.webp",
+      "file": "assets/9cf2292364db38e5-gal-03.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-04.webp",
+      "file": "assets/5cb6cc006b723f02-gal-04.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/setting-banner.mp4",
+      "file": "assets/aa506873ec9f11a7-setting-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/setting-banner-mobile.mp4",
+      "file": "assets/a46883e27e575a6a-setting-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-01-1.webp",
+      "file": "assets/926f8b9bb5368e1b-gal-01-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-02-1.webp",
+      "file": "assets/89bd119470cb9b78-gal-02-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-03-1.webp",
+      "file": "assets/ef1177498d71e6d9-gal-03-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-04-1.webp",
+      "file": "assets/5c0bec6ae252333e-gal-04-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-05-1.webp",
+      "file": "assets/8d6022dffef87e9f-gal-05-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-06-1.webp",
+      "file": "assets/54534f08ba8d8bfc-gal-06-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/engraving-banner.mp4",
+      "file": "assets/26ec6fee2bb6cc78-engraving-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/engraving-banner-mobile.mp4",
+      "file": "assets/8bfa8c6985cd9195-engraving-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-01.webp",
+      "file": "assets/3e1d412a3e781966-gal-01.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-02.webp",
+      "file": "assets/0e8dac4549b55145-gal-02.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-03.webp",
+      "file": "assets/17962c3442de59a4-gal-03.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-04.webp",
+      "file": "assets/7a72535f4e1b7083-gal-04.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/finishing-banner.mp4",
+      "file": "assets/349810744124d862-finishing-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/finishing-banner-mobile.mp4",
+      "file": "assets/cf429e0bd3a5aacf-finishing-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-01-2.webp",
+      "file": "assets/45d59cccb2c196b8-gal-01-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-02-2.webp",
+      "file": "assets/495f4a437340b3db-gal-02-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-03-2.webp",
+      "file": "assets/beeb4e0e8234aefa-gal-03-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-04-2.webp",
+      "file": "assets/434ea385ed8f8c1d-gal-04-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-05-2.webp",
+      "file": "assets/9bd2bbc0fc83873c-gal-05-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/08/gal-06-2.webp",
+      "file": "assets/dcf1fb07bd02a45f-gal-06-2.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/restoration-banner.mp4",
+      "file": "assets/66d2bebe55418ea0-restoration-banner.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/restoration-banner-mobile.mp4",
+      "file": "assets/b4ab4c995e92b1cd-restoration-banner-mobile.mp4",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-01-1.webp",
+      "file": "assets/0bf245d47dab8a9a-gal-01-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-02-1.webp",
+      "file": "assets/40e23ddbe72ff0b9-gal-02-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-03-1.webp",
+      "file": "assets/80b3413655e6e358-gal-03-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/uploads/2026/09/gal-04-1.webp",
+      "file": "assets/aafaf93d58b2487f-gal-04-1.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Brandon-Light-B1oz_xNh.otf",
+      "file": "assets/99a1cff54706c3c5-Brandon-Light-B1oz_xNh.otf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Brandon-Regular-DcLcAK8P.otf",
+      "file": "assets/17c21904687becac-Brandon-Regular-DcLcAK8P.otf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Brandon-Medium-CfhERIgp.otf",
+      "file": "assets/a117b2fd14bcd205-Brandon-Medium-CfhERIgp.otf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Brandon-Bold-p1w07JfF.otf",
+      "file": "assets/ebd6164c8fa9dfc2-Brandon-Bold-p1w07JfF.otf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Suisse-Regular-BfMp-RHT.ttf",
+      "file": "assets/66b15a3141beb097-Suisse-Regular-BfMp-RHT.ttf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Suisse-Medium-DkGfWIxz.ttf",
+      "file": "assets/d2fcafe0c4f7ae18-Suisse-Medium-DkGfWIxz.ttf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/Suisse-Mono-BbVS0WhX.ttf",
+      "file": "assets/b07873b4214da146-Suisse-Mono-BbVS0WhX.ttf",
+      "saved": true
+    },
+    {
+      "url": "https://www.nirugroup.com/wp-content/themes/niru/dist/assets/menu-overlay-watchmaker-D39FNPHU.jpg",
+      "file": "assets/5bd5cdeceb69efd0-menu-overlay-watchmaker-D39FNPHU.jpg",
+      "saved": true
+    }
+  ],
+  "issues": [
+    "Some JavaScript features may need a local web server."
+  ]
+}
